@@ -9,6 +9,6 @@ def main():
 	basepath="/"
 	if len(sys.argv)>1:
 		basepath=sys.argv[1]
-	thefunctionthatdeyeets("static","public")
+	thefunctionthatdeyeets("static","docs")
 	generate_my_recursive_page("content","template.html","docs",basepath)
 main()
